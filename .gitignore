@@ -1,0 +1,36 @@
+# ===== Arduino / PlatformIO =====
+build/
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+*.hex
+*.bin
+*.elf
+*.map
+*.o
+*.d
+
+# ===== Arduino IDE 2.x =====
+.theia/
+
+# ===== Secrets / local config =====
+secrets.h
+secrets.cpp
+config_local.h
+*.local
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db
+desktop.ini
+._*
+
+# ===== Editor =====
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== Logs =====
+*.log
