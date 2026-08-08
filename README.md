@@ -33,3 +33,8 @@ MIT
 
 ## Project
 Part of the HaptiCaster product line — [hapticaster.com](https://hapticaster.com)
+
+
+
+## Commercial Inquiries
+Interested in HaptiCaster for your product? MassiveProfits2u@proton.me
