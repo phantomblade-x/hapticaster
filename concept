@@ -1,0 +1,9 @@
+Phone (BT) → ESP32-S3 BLE Sink
+                      ↓
+              ┌─────────────┐
+              │   I2S/SPI   │  ← PCM5102A or similar DAC
+              │   to DAC    │     → Analog stereo out to amplifier
+              └─────────────┘
+                      ↓
+              BLE Audio Source
+                    → Headphones
